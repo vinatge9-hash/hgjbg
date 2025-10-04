@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact ApparelAI Reviews</title>
+  <meta name="description" content="Get in touch to request a demo or ask questions about our apparel review chatbot." />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="antialiased bg-white text-gray-900">
+  <header class="bg-white shadow sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a href="index.html" class="text-xl font-bold text-gray-800">ApparelAI Reviews</a>
+        <nav class="hidden md:flex space-x-4">
+          <a href="index.html" class="text-gray-600 hover:text-gray-900">Home</a>
+          <a href="about.html" class="text-gray-600 hover:text-gray-900">About</a>
+          <a href="contact.html" class="text-gray-600 hover:text-gray-900">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <section class="max-w-2xl mx-auto">
+      <h1 class="text-3xl font-semibold mb-4">Get in touch</h1>
+      <p class="text-gray-700 mb-6">Tell us about your apparel brand and what you’d like to achieve with an AI-powered review chatbot.</p>
+      <form id="contactForm" class="space-y-4">
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Name</label>
+          <input type="text" name="name" required class="mt-1 w-full border border-gray-300 rounded-md p-2" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Email</label>
+          <input type="email" name="email" required class="mt-1 w-full border border-gray-300 rounded-md p-2" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Brand / Company</label>
+          <input type="text" name="brand" class="mt-1 w-full border border-gray-300 rounded-md p-2" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Product / Collection</label>
+          <input type="text" name="product" class="mt-1 w-full border border-gray-300 rounded-md p-2" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Message</label>
+          <textarea name="message" rows="4" class="mt-1 w-full border border-gray-300 rounded-md p-2"></textarea>
+        </div>
+        <button type="submit" class="px-6 py-3 rounded-md bg-indigo-600 text-white font-semibold hover:bg-indigo-500 transition">Send Message</button>
+        <p id="formStatus" class="text-sm text-gray-600"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-white border-t mt-8">
+    <div class="max-w-7xl mx-auto px-4 py-6 text-sm text-gray-600">© 2025 ApparelAI Reviews. All rights reserved.</div>
+  </footer>
+
+  <script>
+    // Simple form submission simulation
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const status = document.getElementById('formStatus');
+      status.textContent = 'Submitting...';
+      setTimeout(() => {
+        status.textContent = 'Thank you! Your message has been received. We will contact you shortly.';
+        this.reset();
+      }, 1200);
+    });
+  </script>
+</body>
+</html>
